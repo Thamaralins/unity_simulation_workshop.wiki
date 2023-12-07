@@ -1,7 +1,6 @@
 Welcome to the unity_simulation_workshop wiki!
 
-For the development of the simulator, two essential components are needed: Unity, which will serve as the simulation platform, and ROS (Robot Operating System), essential to establish efficient communication between Unity and the processes related to the simulation.
-The integration of ROS will allow the coordination and control of robotic systems in the simulated environment, making it possible to implement various functionalities and test scenarios.
+To follow the workshop, the installation of Unity 2022 is required, which will serve as a platform for developing the simulation. We also recommend installing the ROS 2 (Robot Operating System) robotics framework so that you can follow the workshop in its entirety, as it will be used to communicate with Unity. However, installing ROS is optional and you will be able to follow most of the workshop without it.
 
 # Installing Softwares
 
