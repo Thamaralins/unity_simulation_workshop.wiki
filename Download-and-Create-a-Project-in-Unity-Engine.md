@@ -11,9 +11,10 @@ To install any version of Unity and manage your projects, you must first have Un
    $ sudo apt update
    $ sudo apt install libgconf-2-4 libglu1 libxcursor1 libxrandr2 libxinerama1 libxi6
    ```
-3. If you are using Ubuntu 22, you will also need to download and install the "libssl1.1_1.1.1f-1ubuntu2.18_amd64.deb" package.
+3. If you are using Ubuntu 22, you will also need to download and install the "libssl1.1_1.1.1f-1ubuntu2.18_amd64.deb" package. This package is in the "Download Unity (.deb)" folder located in this repository.
+
    ```
-   $ dpkg -i libssl1.1_1.1.1f-1ubuntu2.18_amd64.deb
+   $ sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.18_amd64.deb
    ```
 
 ### Step 1.1: Download and Install Unity Hub (Windows)
